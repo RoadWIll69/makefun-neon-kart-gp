@@ -1,7 +1,7 @@
 # ROADWILL: NEON KART GP
 
-![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/RoadWIll69/makefun-neon-kart-gp/rank.svg)
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/RoadWIll69/makefun-neon-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 ![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/RoadWIll69/makefun-neon-kart-gp/reward.svg)
 
 Entry for the make.fun bounty **best-kart-racer-game-20261222-1600** ($100, 50 places):
